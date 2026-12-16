@@ -6,18 +6,19 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **1** | 0 | 1 | 0 | `2026-12-15` |
+| **2** | 0 | 1 | 1 | `2026-12-16` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [17. Grid unique paths
 POTD](./DSA/General/grid-unique-paths) | [JAVA](./DSA/General/grid-unique-paths/solution.java) | 🟡 Medium | `General` | `2026-12-15` |
+| 0002 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [JAVA](./DSA/General/trapping-rainwater/solution.java) | 🔴 Hard | `General` | `2026-12-16` |
 
 ---
 
